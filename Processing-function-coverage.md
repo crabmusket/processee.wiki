@@ -49,7 +49,7 @@ Processing | Processee
 `image` | `@drawImage`
 `createImage` | `@makeNewImage`
 `imageMode` | Not implemented by design
-`pixels[]` | `@getImagePixel` and `@setImagePixel` (or `@forEachPixelOf`)
+`pixels[]` | `@getImagePixel` and `@setImagePixel`
 `updatePixels` | Not needed
 `set` | `@setImagePixel` if an image is loaded
 `get` | `@getImagePixel` if an image is loaded
