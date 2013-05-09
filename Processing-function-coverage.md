@@ -2,6 +2,15 @@ How do Processee's features compare with Processing?
 I'm glad you asked.
 The tables below show [Processing functions](http://processingjs.org/reference/) and their equivalents in Processee, if implemented.
 
+**Program**
+
+Processing | Processee
+-----------|----------
+`setup` | `processee.setup`
+`draw` | `processee.everyFrame`
+`loop` | 
+`noLoop` | 
+
 **Primitives**
 
 Processing | Processee
@@ -56,3 +65,17 @@ Processing | Processee
 `blend` | 
 `copy` | 
 `filter` | `@forEachPixelOf` with your own functions
+
+**Input**
+
+Processing | Processee
+-----------|----------
+`mouseX` | `@mouse.x`
+`mouseY` | `@mouse.y`
+`pmouseX` | `@mouse.x` inside an `onMouseMove` event
+`pmouseY` | `@mouse.y` inside an `onMouseMove` event
+`mouseMoved` | `onMouseMove`
+`mouseClicked` | `onClick`
+`mouseDragged` | 
+`mousePressed` | 
+`mouseReleased` | 
