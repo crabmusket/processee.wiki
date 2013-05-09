@@ -27,7 +27,7 @@ Of course, `x` is now `4`.
 If a function has no arguments, you can define and call it like this:
 
     sayHello = -> console.log "Hello"
-	 sayHello()
+        sayHello()
 
 Note there are no parentheses on the left of the arrow (because there are no arguments),
 but there are parentheses after the function name when we call it.
@@ -40,8 +40,8 @@ Now, what about this?
 This is actually _calling_ `someFunction` with an _anonymous function_ (which prints `"Hello"`) as an argument.
 It's the same as this:
 
-	 tempFunction = -> console.log "Hello"
-	 someFunction tempFunction
+    tempFunction = -> console.log "Hello"
+    someFunction tempFunction
 
 Okay, now let's get started!
 
@@ -51,21 +51,21 @@ Most of what you do in Processee will be inside calls to some _methods_ of the `
 If that doesn't mean much to you, have a look at this:
 
     drawStuff = ->
-	     @canvasSize = dim 200, 200
-		  @drawSquare
-		  	   x: 100
-				y: 100
-				size: 30
+        @canvasSize = dim 200, 200
+        @drawSquare
+            x: 100
+            y: 100
+            size: 30
     
-	 processee.once drawStuff
+    processee.once drawStuff
 
 `once` is one of the `processee` object's _members_, which just means functions that belong to an object.
 It takes a function, and calls that function one time at the start of the program.
 If you wanted to save a couple of lines, you could also write this:
 
     processee.once ->
-	     @canvasSize = dim 200, 200
-		  # And so on
+        @canvasSize = dim 200, 200
+        # And so on
 
 This uses the _anonymous function_ pattern I told you about in that section you might have skipped.
 You can think of this as just replacing `drawOnce` with everything from the arrow onwards.
@@ -109,5 +109,4 @@ Now you know how to call a drawing function, let's explore some different ones.
 It needs a `width` and a `height`, instead of just a `size` like we gave `@drawSquare`.
 But like `@drawSquare`, it needs `x` and `y` coordinates.
 If you don't give it any, they'll default to `0`.
-
 
