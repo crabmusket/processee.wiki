@@ -58,6 +58,7 @@ Processing | Processee
 `image` | `@drawImage`
 `createImage` | `@makeNewImage`
 `imageMode` | Not implemented by design
+`loadPixels` | Not implemented by design
 `pixels[]` | `@getImagePixel` and `@setImagePixel`
 `updatePixels` | Not needed
 `set` | `@setImagePixel` if an image is loaded
