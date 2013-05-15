@@ -51,7 +51,7 @@ Most of what you do in Processee will be inside calls to some _methods_ of the `
 If that doesn't mean much to you, have a look at this:
 
     drawStuff = ->
-        @canvasSize = dim 200, 200
+        @canvasSize = width: 200, height: 200
         @drawSquare
             x: 100
             y: 100
@@ -64,7 +64,7 @@ It takes a function, and calls that function one time at the start of the progra
 If you wanted to save a couple of lines, you could also write this:
 
     processee.once ->
-        @canvasSize = dim 200, 200
+        @canvasSize = width: 200, height: 200
         # And so on
 
 This uses the _anonymous function_ pattern I told you about in that section you might have skipped.
@@ -95,11 +95,9 @@ The _members_ of the object can be in any order, and you can even leave some out
         size: 30
 
 Processee will substitute some default values for the ones you leave out.
-If you want to save space, you can wrap your _object_ in curly braces and write it all on one line, like this:
+If you want to save space, you write the members all on one line and separate them with commas:
 
-    @drawSquare {x: 100, y: 100, size: 30}
-
-Notice how you have to put commas between the members if they're on the same line.
+    @drawSquare x: 100, y: 100, size: 30
 
 ### Primitives
 
@@ -109,4 +107,3 @@ Now you know how to call a drawing function, let's explore some different ones.
 It needs a `width` and a `height`, instead of just a `size` like we gave `@drawSquare`.
 But like `@drawSquare`, it needs `x` and `y` coordinates.
 If you don't give it any, they'll default to `0`.
-
