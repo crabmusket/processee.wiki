@@ -80,3 +80,15 @@ Processing | Processee
 `mouseDragged` | 
 `mousePressed` | 
 `mouseReleased` | 
+
+**Text**
+
+Processing | Processee
+-----------|----------
+`text` | 
+`textFont` | 
+`loadFont` | 
+`textMode` | 
+`textSize` | 
+`textWidth` | 
+`textAlign` | 
