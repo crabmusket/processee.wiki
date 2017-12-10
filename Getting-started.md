@@ -27,7 +27,7 @@ Of course, `x` is now `4`.
 If a function has no arguments, you can define and call it like this:
 
     sayHello = -> console.log "Hello"
-        sayHello()
+    sayHello()
 
 Note there are no parentheses on the left of the arrow (because there are no arguments),
 but there are parentheses after the function name when we call it.
